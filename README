@@ -1,0 +1,29 @@
+# Landing Page Project
+This project aims to give you real-world scenarios of manipulating the DOM. The functionality you will be using serves two purposes: to prepare you for appending dynamically added data to the DOM, and to show you how javascript can improve the usability of an otherwise static site. This project barely touches the surface of what is possible, but it does use some incredibly common events, methods, and logic.
+
+
+# Styling
+- Styling  added for active states.
+- CSS class active state when the element is in the viewport.
+- The active section in the Navbar is highlighted.
+
+# HTML Structure
+
+There are at  4 sections  added to the page.
+
+## main website features
+- dynamic navigatin elements by using:
+Append, appendChild, and innerHTML.
+- Section Active State:
+
+- smooth scrolling:
+*Use addEventListener('click',....) to listen to the click event.
+*Use preventDefault() as if there is a default event occurring we need to stop that.
+*There are several javascript methods for scrolling, scroll(), scrollBy(), and scrollIntoView() are all acceptable.
+A smooth scrolling behavior is expected in the  Landing Page Project>
+
+
+# Landing Page Project
+
+
+
